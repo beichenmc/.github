@@ -1,8 +1,29 @@
-# 北辰 BeichenMC
+<p align="center">
+  <a href="https://beichen.uhce.top">
+    <img src="hero-banner.png" alt="BeichenMC (北辰) — Pure Rust Minecraft 26.3 Server Engine, Multi-Version Proxy & WebAssembly Plugin Runtime" width="100%">
+  </a>
+</p>
 
-High-performance, MIT-licensed **Minecraft: Java Edition 26.3 (protocol 777)** server engine and **Java 1.20–26.3 / Bedrock Edition** edge proxy written in Rust, with a sandboxed **WebAssembly (`wasm32-wasip2`)** plugin ecosystem.
+<p align="center">
+  <a href="https://beichen.uhce.top"><img src="https://img.shields.io/badge/Website-beichen.uhce.top-e11d3f?style=flat-square" alt="Website"></a>
+  <a href="https://github.com/beichenmc/beichenmc/releases/latest"><img src="https://img.shields.io/github/v/release/beichenmc/beichenmc?style=flat-square&label=Latest%20Release&color=e11d3f" alt="Latest Release"></a>
+  <a href="https://github.com/beichenmc/beichenmc/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-e11d3f?style=flat-square" alt="MIT License"></a>
+  <a href="https://github.com/beichenmc/beichenmc"><img src="https://img.shields.io/badge/Rust-1.98%2B-dea584?style=flat-square&logo=rust&logoColor=white" alt="Rust 1.98+"></a>
+  <a href="https://github.com/beichenmc?q=beichen-&type=all"><img src="https://img.shields.io/badge/WASM%20Plugins-27%20MIT%20Repos-654ff0?style=flat-square&logo=webassembly&logoColor=white" alt="27 MIT WASM Plugins"></a>
+</p>
 
-**Website:** [beichen.uhce.top](https://beichen.uhce.top)
+<p align="center">
+  <a href="https://beichen.uhce.top"><strong>Website</strong></a> ·
+  <a href="https://github.com/beichenmc/beichenmc"><strong>Core Monorepo</strong></a> ·
+  <a href="https://github.com/beichenmc/beichenmc/releases/latest"><strong>Downloads</strong></a> ·
+  <a href="https://github.com/beichenmc/beichenmc/blob/main/docs/perf/v0.2.0-benchmarks.md"><strong>Benchmarks</strong></a> ·
+  <a href="https://github.com/beichenmc/beichenmc/blob/main/docs/plugin-api.md"><strong>Plugin SDK</strong></a> ·
+  <a href="https://github.com/beichenmc/beichenmc/blob/main/SECURITY.md"><strong>Security</strong></a>
+</p>
+
+---
+
+High-performance, MIT-licensed **Minecraft: Java Edition 26.3 (protocol 777)** server engine (standalone `online-mode=true` or proxy-fronted) and **Java 1.20–26.3 / Bedrock Edition** edge proxy written in Rust, with a sandboxed **WebAssembly (`wasm32-wasip2`)** plugin ecosystem.
 
 > [!IMPORTANT]
 > **Disclaimer & Minecraft EULA:** BeichenMC is an unofficial open-source server and proxy implementation written in Rust with zero Mojang assets distributed in any repository or release binary. **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.** Required runtime game data tables are extracted locally by the server operator from Mojang's official server JAR after accepting the [Minecraft EULA](https://aka.ms/MinecraftEULA) via `beichenmc --extract --accept-eula`.
@@ -13,7 +34,7 @@ High-performance, MIT-licensed **Minecraft: Java Edition 26.3 (protocol 777)** s
 
 | Repository | Description | License |
 |---|---|---|
-| [`beichenmc`](https://github.com/beichenmc/beichenmc) | Unified Rust monorepo: **`beichenmc`** (MC 26.3 dedicated backend server, runtime data loader, SIMD worldgen, anticheat, profiler, WIT plugin runtime & MIT guest SDK), **`beichenmc-proxy`** (Java 1.20–26.3 `beichen-via`, native Bedrock/WebRTC `beichen-geyser`, Auth/Limbo, Moderation, Anti-Bot), and **`beichen-plugin-compile`** (offline `.wasm` → `.cwasm` AOT precompiler) | MIT |
+| [`beichenmc`](https://github.com/beichenmc/beichenmc) | Unified Rust monorepo (**46 workspace crates**): **`beichenmc`** (MC 26.3 server with built-in Mojang `online-mode=true` auth & AES-128/CFB8 encryption, runtime data loader, SIMD worldgen, Stage 3 parallel tick, anticheat, profiler, WIT plugin runtime & MIT guest SDK), **`beichenmc-proxy`** (Java 1.20–26.3 `beichen-via`, native Bedrock/WebRTC `beichen-geyser`, Auth/Limbo, Moderation, Anti-Bot), and **`beichen-plugin-compile`** (offline `.wasm` → `.cwasm` AOT precompiler) | MIT |
 
 ---
 
