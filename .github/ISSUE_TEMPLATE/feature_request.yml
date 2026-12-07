@@ -1,0 +1,23 @@
+name: Feature Request
+description: Propose a new feature, command, config knob, or protocol enhancement
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What workflow or server setup is currently missing or difficult?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the behavior, command syntax, config schema, or WIT API you'd like to see.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or compatibility notes
+      description: Mention any existing ecosystem schemas or protocols this should interoperate with.
