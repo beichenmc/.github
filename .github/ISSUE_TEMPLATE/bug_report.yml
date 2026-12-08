@@ -1,13 +1,13 @@
-name: Bug Report
-description: Report an unexpected behavior, crash, or parity bug
+name: Bug or Crash Report
+description: Report a server crash, connection issue, or plugin bug
 labels: ["bug"]
 body:
   - type: input
     id: version
     attributes:
       label: BeichenMC & Plugin Version
-      description: Release tag or commit SHA (plus Minecraft client version if relevant)
-      placeholder: "beichenmc v0.2.1 / plugin v0.1.0 / MC 26.3"
+      description: Release tag or commit SHA, plus your OS (Linux / Windows / ARM64)
+      placeholder: "beichenmc v0.2.4 / Linux x86_64 / MC 26.3"
     validations:
       required: true
   - type: textarea
@@ -31,5 +31,5 @@ body:
     id: logs
     attributes:
       label: Relevant logs or config
-      description: Redact secrets, tokens, forwarding secrets, and database URLs before posting.
+      description: Remove any secrets, tokens, or database passwords before posting.
       render: text

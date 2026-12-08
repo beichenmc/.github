@@ -1,0 +1,35 @@
+name: Vanilla Behavior Difference
+description: Report a farm, redstone circuit, mob, block, or command that behaves differently from vanilla Minecraft 26.3
+labels: ["parity", "bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: BeichenMC Version
+      placeholder: "v0.2.4 (Linux / Windows / ARM64)"
+    validations:
+      required: true
+  - type: textarea
+    id: vanilla
+    attributes:
+      label: What happens on vanilla 26.3?
+      description: Briefly describe how the official Minecraft 26.3 server behaves.
+    validations:
+      required: true
+  - type: textarea
+    id: beichen
+    attributes:
+      label: What happens on BeichenMC instead?
+      description: Describe the difference you observed.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Place / summon ...
+        2. Run ...
+        3. Observe ...
+    validations:
+      required: true

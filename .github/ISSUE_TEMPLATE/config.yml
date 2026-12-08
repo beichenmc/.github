@@ -1,8 +1,11 @@
 blank_issues_enabled: true
 contact_links:
+  - name: Setup Help & Questions (GitHub Discussions)
+    url: https://github.com/beichenmc/beichenmc/discussions
+    about: Ask setup questions, share benchmarks, or chat about plugins.
+  - name: Downloads & Server Docs
+    url: https://beichen.uhce.top/docs
+    about: Step-by-step setup for Linux, Windows, world migration, systemd, and Pterodactyl/Pelican.
   - name: Security Vulnerability (Private)
     url: https://github.com/beichenmc/beichenmc/security/advisories
     about: Report security vulnerabilities privately via GitHub Security Advisories.
-  - name: BeichenMC Website
-    url: https://beichen.uhce.top
-    about: Documentation, benchmarks, and releases.
