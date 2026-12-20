@@ -28,7 +28,8 @@
 
 | Repository | What it does | License |
 |---|---|---|
-| [`beichenmc`](https://github.com/beichenmc/beichenmc) | Standalone **Minecraft: Java Edition 26.4 server** (`beichenmc`) with native folder/<code>.zip</code> datapacks and optional Paper `.jar` JVM bridge, companion **Java 1.20–26.4 + Bedrock edge proxy** (`beichenmc-proxy`), and offline `.wasm` → `.cwasm` plugin precompiler (`beichen-plugin-compile`). Zero JVM at runtime by default; zero Mojang assets bundled. | MIT |
+| [`beichenmc`](https://github.com/beichenmc/beichenmc) | Standalone **Minecraft: Java Edition 26.4 server** (`beichenmc`) with native folder/`.zip` datapacks and optional Paper `.jar` JVM bridge, companion **Java 1.20–26.4 + Bedrock edge proxy** (`beichenmc-proxy`), and offline `.wasm` → `.cwasm` plugin precompiler (`beichen-plugin-compile`). Zero JVM at runtime by default; zero Mojang assets bundled. | MIT |
+
 ## 27 Free WebAssembly Plugins
 
 Every plugin below is an independent MIT Rust/WebAssembly (`.wasm`) plugin built for BeichenMC. Download a release, drop it in `plugins/`, and restart — or search them interactively at [beichen.uhce.top/plugins](https://beichen.uhce.top/plugins).
