@@ -7,7 +7,7 @@ body:
     attributes:
       label: BeichenMC & Plugin Version
       description: Release tag or commit SHA, plus your OS (Linux / Windows / ARM64)
-      placeholder: "beichenmc v0.2.4 / Linux x86_64 / MC 26.3"
+      placeholder: "beichenmc v1.0.0-alpha.1 / Linux x86_64 / MC 26.4"
     validations:
       required: true
   - type: textarea

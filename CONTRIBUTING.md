@@ -1,31 +1,22 @@
 # Contributing to BeichenMC
 
-Thank you for contributing to BeichenMC and its official MIT WebAssembly plugin ecosystem!
+**Issues are the best way to help.** Bug reports, crash logs, differences from vanilla and ideas are all welcome.
 
-## Licensing & Compliance Requirements
+We don't take pull requests from outside on the server and plugin repositories right now. The project moves fast, and we have to be careful about where Minecraft-related code comes from. If you've fixed something, open an issue and describe the problem and how you solved it. We'll credit you if we use it.
 
-1. **MIT License:** All contributions to public repositories under `github.com/beichenmc` are licensed under the MIT License.
-2. **Minecraft EULA (Zero Mojang Assets):**
-   - Never commit Mojang-copyrighted assets, JSON/NBT data tables, `.jar`/`.class` files, localization files (`en_us.json`), or decompiler citations/snippets.
-   - Core builds must compile from source with zero Java and zero Mojang assets; run `cargo run -p beichen-vanilla-extract -- check-eula` in `beichenmc` before submitting a PR.
-3. **Independent Plugin Implementations:**
-   - Never copy or translate code, language catalogs, or documentation examples from GPLv3, AGPL, or proprietary plugins.
-   - Implement interoperability independently from public command/permission schemas, configuration formats, or open wire protocols, and preserve each plugin's `## Interoperability Notice`.
+You're free to fork any of these projects under the license in its repository.
 
-## Building & Testing WASM Plugins
+## What makes a good report
 
-```bash
-rustup target add wasm32-wasip2
+- What you did, what you expected and what happened instead.
+- The server version, your operating system and your Minecraft version.
+- For plugins, the plugin version and whether the problem goes away without it.
+- The relevant part of the log. Remove IP addresses and tokens first.
 
-# Run unit tests on your host target
-cargo test --target <host-triple>
+Please describe Minecraft's behavior from playing or testing it. Don't paste decompiled Minecraft code or attach Mojang files.
 
-# Build the release WASM component
-cargo build --release --target wasm32-wasip2
-```
+## Where to go
 
-## Pull Request Checklist
-
-- Code is formatted with `cargo fmt` and compiles cleanly without new warnings.
-- Unit tests pass on host target and (for plugins) `cargo build --release --target wasm32-wasip2` succeeds.
-- Performance-sensitive paths avoid unnecessary per-tick O(players²) work, unconditional packet broadcasts, and hot-loop allocations.
+- **Bugs and ideas:** open an issue in the repository it's about. If you're not sure which one, use [beichenmc](https://github.com/beichenmc/beichenmc/issues).
+- **Setup help and questions:** [Discussions](https://github.com/beichenmc/beichenmc/discussions).
+- **Security problems:** report them privately, as described in [SECURITY.md](https://github.com/beichenmc/.github/blob/main/SECURITY.md).
